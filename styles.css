@@ -175,3 +175,15 @@ footer { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
   .story-index { flex-direction: column; }
   #mongoose .mongoose-study { max-width: min(52%,17rem); }
 }
+
+
+/* Keep the first choice and its two street-level reveals in reading order. */
+.hero { grid-template-columns: minmax(0, 1fr); }
+.city-invitation h2 { font-size: clamp(1.7rem, 3vw, 3rem); }
+.city-invitation p { margin-top: .5rem; }
+.hero > .enter { justify-self: start; }
+.city-pair { width: 100%; }
+.city-pair .inspect-image, .city-pair figure > img { width: 100%; aspect-ratio: 16 / 9; min-height: 0; object-fit: contain; background: var(--wall); }
+.city-pair .inspect-image img { width: 100%; height: 100%; object-fit: contain; }
+.city-pair details { margin-top: 1rem; }
+.city-pair details figure { margin-block: 1rem; }

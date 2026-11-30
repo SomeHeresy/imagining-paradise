@@ -3,7 +3,7 @@
   1. Find a gallery by searching for GALLERY START and its title.
   2. EDIT WORDING marks visible labels and curator notes.
   3. EDIT IMAGE marks an img. Copy your picture into assets/images, update src and alt,
-     then update EDIT CREDIT. Use only documented human-made works with a source and reuse terms. The opening photograph is a separate detail crop.
+     then update EDIT CREDIT. Use only documented human-made works with a source and reuse terms.
   4. To reorder a stop, move its whole GALLERY START through GALLERY END block.
      Keep figure and section ids stable so comparisons, bookmarks, and detail views follow.
   5. OPTIONAL DETAIL marks removable enhancements. To edit spacing or colors open styles.css.
@@ -15,7 +15,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4ed">
   <meta name="description"
-    content="An image-led exhibition of the worlds people have imagined, from ancient Dilmun to Panga.">
+    content="An image-led exhibition of the worlds people have imagined, from ancient Dilmun to Cooper Station.">
   <title>Imagining Paradise: From Heaven to Utopia and Beyond</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -41,18 +41,41 @@
       <h1>Imagining <em>Paradise</em></h1>
       <p class="subtitle">From Heaven to Utopia and Beyond</p>
     </div>
-    <figure class="hero-art">
-      <!-- EDIT IMAGE: This opening detail has its own file so you may change it independently. -->
-      <img src="assets/images/paradise-entrance.jpg" alt="Angels and the blessed meet in a garden of flowering plants."
-        fetchpriority="high">
-      <!-- EDIT CREDIT: The full object appears in the garden-and-island gallery. -->
-      <figcaption><a href="#paradise-art">Giovanni di Paolo · Paradise, detail · 1445</a></figcaption>
-    </figure>
-    <div class="intro invitation">
-      <p class="hero-question">Whose happiness do you see first?</p>
-      <p class="entrance-label">Across the garden, people greet one another in pairs and small groups. Which greeting caught your eye first?</p>
-      <a class="enter" href="#rumpelstiltskin">Enter the spinning room</a>
+    <div class="city-invitation">
+      <h2>Which city would you want to live in?</h2>
+      <p>Pick a skyline. Imagine the view from your window, then step outside.</p>
     </div>
+    <div class="pair city-pair">
+      <div>
+        <figure id="night-city">
+          <img fetchpriority="high" decoding="async" src="https://static.cdprojektred.com/cms.cdprojektred.com/cyberpunk-pmc/ae/aeb01d82-5dce-4f2a-8971-d6666279157e_big.jpg" alt="A cat overlooks illuminated towers and billboards from a ledge above Night City.">
+          <figcaption><strong>Night City</strong> · <cite>Cyberpunk 2077</cite>, 2020<br><a href="https://www.cyberpunk.net/en/photo-mode-challenge/art/40645">CD PROJEKT RED photo-mode gallery</a></figcaption>
+        </figure>
+        <details class="story-turn">
+          <summary>See Night City at street level</summary>
+          <figure id="night-alley">
+          <img loading="lazy" decoding="async" src="https://static.tweaktown.com/news/7/6/76853_207_heres-the-fix-to-blurry-cyberpunk-2077-with-nvidia-dlss-enabled_full.jpg" alt="Garbage bags spill across a narrow alley beside dumpsters and stained concrete walls.">
+          <figcaption><strong>The back alley</strong> · <cite>Cyberpunk 2077</cite>, 2020<br><a href="https://www.tweaktown.com/news/76853/heres-the-fix-to-blurry-cyberpunk-2077-with-nvidia-dlss-enabled/index.html">Game capture via TweakTown</a></figcaption>
+        </figure>
+          <p>Someone has to pass those bags on the way home. When you chose a window, which side of the building did you picture?</p>
+        </details>
+      </div>
+      <div>
+        <figure id="los-angeles">
+          <img fetchpriority="high" decoding="async" src="https://miro.medium.com/v2/resize:fit:1400/1*GVs_7Di9GMvVe5OKjGKcqA.jpeg" alt="Blue and amber light cuts through the haze between towers over Los Angeles.">
+          <figcaption><strong>Los Angeles</strong> · <cite>Blade Runner 2049</cite>, 2017<br><a href="https://thekavernacle.medium.com/philip-k-dick-and-the-art-of-vague-worldbuilding-blade-runner-2049-man-in-the-high-castle-450e8b3183a0">Film still via The Kavernacle</a></figcaption>
+        </figure>
+        <details class="story-turn">
+          <summary>See Los Angeles at street level</summary>
+          <figure id="la-market">
+          <img loading="lazy" decoding="async" src="https://miro.medium.com/v2/resize:fit:2000/1*LsZowQFx0XEf3yt50irArA.png" alt="People in raincoats crowd beneath a metal canopy lit by fluorescent strips and a neon sign.">
+          <figcaption><strong>The street market</strong> · <cite>Blade Runner 2049</cite>, 2017<br><a href="https://medium.com/@vedant1720/blade-runner-2049-cinematography-analysis-324a47a1d4a5">Film frame via Vedant</a></figcaption>
+        </figure>
+          <p>From above, the lights looked like part of the skyline. Down here, people crowd under them to get out of the rain. Where would you stand?</p>
+        </details>
+      </div>
+    </div>
+    <a class="enter" href="#rumpelstiltskin">Enter the spinning room</a>
   </div>
   <nav id="story-route" class="story-index" aria-label="Main story route">
     <span class="route-title">Three stories, in order</span>
@@ -185,33 +208,18 @@
     </section>
     <!-- GALLERY END: The price of happiness -->
 
-    <!-- GALLERY START: A future after refusal
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
-    <section class="gallery" id="panga" data-stop="Panga" data-era="2021" aria-labelledby="panga-title">
-      <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
-      <p class="place">Epilogue · Becky Chambers · 2021</p>
-      <h2 id="panga-title">A future after refusal</h2>
+    <!-- GALLERY START: After Omelas -->
+    <section class="gallery" id="panga" aria-labelledby="panga-title">
+      <p class="place">After Omelas · Inside the Citadel</p>
+      <h2 id="panga-title">A walk through the Presidium</h2>
       <figure id="panga-art">
-        <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
-        <img loading="lazy" decoding="async" src="assets/images/panga.jpg?edition=archive-1"
-          alt="On a mountain road a traveler approaches a low teahouse where a woman stands beside a bench.">
-        <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
-        <figcaption>Utagawa Hiroshige, <cite>Okabe</cite>, ca. 1842.</figcaption>
-        <div class="work-note">
-          <!-- EDIT WORDING: This note appears directly below the artwork. -->
-          <p>A low bench sits at the edge of the road. Hiroshige gives the traveler somewhere to stop for tea. In Becky
-            Chambers’s novel, a tea monk and a robot can meet because the robots of Panga once chose to put down their
-            tools and leave. After Omelas, what does it mean to be free to stop?</p>
-          <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
-          <p>Japanese woodblock print. The Metropolitan Museum of Art, Open Access (CC0). <a
-              href="https://www.metmuseum.org/art/collection/search/37027">Print record</a> · <a
-              href="https://us.macmillan.com/books/9781250807748/apsalmforthewildbuilt/">Chambers’s novel and
-              excerpt</a>.</p>
-        </div>
-      </figure>
-      <p class="question">Who gets to decide whether this world is good?</p>
+          <img loading="lazy" decoding="async" src="https://cdn.mos.cms.futurecdn.net/8CUCvvum8TARv5Q2CbsFUW.jpg" alt="Trees and water run between bridges inside the Citadel’s Presidium.">
+          <figcaption><strong>The Presidium</strong> · <cite>Mass Effect</cite>, 2007<br><a href="https://www.pcgamer.com/mass-effects-citadel-is-one-of-the-best-virtual-cities-bioware-has-ever-created/">BioWare game image via PC Gamer</a></figcaption>
+        </figure>
+      <p class="question">If you walked away from Omelas and arrived here, what would make you stay?</p>
+      <div class="work-note"><p>Someone chose to give a space station trees, water, and room to walk. Most Citadel residents live in the Wards. Whose day have you pictured after a walk through this garden?</p><p><a href="https://masseffect.fandom.com/wiki/Presidium">Explore the Presidium and the Wards</a></p></div>
     </section>
-    <!-- GALLERY END: A future after refusal -->
+    <!-- GALLERY END: After Omelas -->
     <nav class="timeline" id="tour" aria-label="Other visions of paradise">
       <h2>Other visions of paradise</h2>
       <div class="route">
@@ -516,40 +524,26 @@
       </section>
       <!-- GALLERY END: A garden and an island -->
 
-      <!-- GALLERY START: A kitchen powered by sunlight
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
-      <section class="gallery" id="ladyland" data-stop="Ladyland" data-era="1905" aria-labelledby="ladyland-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
-        <p class="place">South Asia · Published in Madras, 1905</p>
-        <h2 id="ladyland-title">A kitchen powered by sunlight</h2>
-        <figure id="ladyland-art">
-          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
-          <img loading="lazy" decoding="async" src="assets/images/solar-kitchen.jpg?edition=archive-1"
-            alt="An engraving shows angled mirror panels around a cooking vessel, with a separate cylindrical cover beside the apparatus.">
-          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
-          <figcaption><cite>Adams’ Solar Cooking Apparatus</cite> · <cite>Scientific American</cite>, June 15, 1878.
-          </figcaption>
-          <div class="work-note">
-            <!-- EDIT WORDING: This note appears directly below the artwork. -->
-            <p>Mirrors tilt inward around a cooking vessel. William Adams described testing this apparatus in Bombay in
-              1878. In Rokeya Sakhawat Hossain’s 1905 story, Sister Sara shows Sultana a kitchen supplied by a pipe
-              carrying solar heat. The engraving lets us compare a working invention with the different machine Rokeya
-              imagined.</p>
-            <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
-            <p>Unsigned engraving accompanying W. Adams’s “Cooking by Solar Heat.” Public domain; cropped from the
-              original journal page. <a
-                href="https://0x0.la/survivorlibrary/library-scientific-american-%28series-2%29/scientific-american-1878-06-15-v38-n24.pdf#page=10">Original
-                engraving</a> · <a
-                href="https://scalar.lehigh.edu/literature-of-colonial-south-asia/rokeya-sakahawat-hossain-sultanas-dream-1905-full-text">Ladyland’s
-                kitchen in <cite>Sultana’s Dream</cite></a>.</p>
-          </div>
+      <!-- GALLERY START: Two stations -->
+      <section class="gallery" id="ladyland" data-stop="Two space stations" data-era="2007–2014" aria-labelledby="ladyland-title">
+        <p class="place">Mass Effect · Interstellar</p>
+        <h2 id="ladyland-title">Two places to call home</h2>
+        <div class="pair city-pair">
+          <figure id="ladyland-art">
+          <img loading="lazy" decoding="async" src="https://cdn.mos.cms.futurecdn.net/7SveZJeTmhJdiheMTKfjDM.jpg" alt="Spacecraft approach the Citadel’s illuminated docking area against a violet sky.">
+          <figcaption><strong>The Citadel</strong> · <cite>Mass Effect</cite>, 2007<br><a href="https://www.gamesradar.com/mass-effect-keeper-locations/">BioWare game image via GamesRadar+</a></figcaption>
         </figure>
-        <!-- OPTIONAL DETAIL: This comparison reuses two figure ids in order. To add another,
-         copy the div, change the ids to the two figures you want, and keep their order.
-         Remove this div to remove this comparison. The original works remain in the tour. -->
-        <div data-compare="egypt-art ladyland-art" data-label="Compare the harvest and the solar kitchen"></div>
+          <figure id="cooper-station">
+          <img loading="lazy" decoding="async" src="https://i.stack.imgur.com/csEpF.jpg" alt="Two people walk toward a white farmhouse while rows of crops curve up the station wall behind it.">
+          <figcaption><strong>Cooper Station</strong> · <cite>Interstellar</cite>, 2014<br><a href="https://scifi.stackexchange.com/questions/181274/how-did-cooper-station-sustain-agriculture">Film frame via Science Fiction &amp; Fantasy Stack Exchange</a></figcaption>
+        </figure>
+        </div>
+        <div class="work-note"><p>You’ve walked through the Citadel’s garden. From the docks, try to pick out where someone might live. On Cooper Station, the farmhouse is easy to spot. Follow the fields behind it until the ground curves overhead.</p></div>
+        <p class="question">Would you rather live in Night City or on Cooper Station?</p>
+        <div class="work-note"><p>Picture an ordinary Tuesday in each place. What difference would the technology make to your day? Does more advanced technology make a society better? When you think, “I want to live there,” whose life are you imagining?</p></div>
+        <a href="#night-city">Look at the entrance cities again</a>
       </section>
-      <!-- GALLERY END: A kitchen powered by sunlight -->
+      <!-- GALLERY END: Two stations -->
 
     </div>
   </main>
