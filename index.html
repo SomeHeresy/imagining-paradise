@@ -3,7 +3,7 @@
   1. Find a gallery by searching for GALLERY START and its title.
   2. EDIT WORDING marks visible labels and curator notes.
   3. EDIT IMAGE marks an img. Copy your picture into assets/images, update src and alt,
-     then update EDIT CREDIT. Use only documented human-made works with a source and reuse terms.
+     then update EDIT CREDIT. Use only documented human-made works with a source and reuse terms. The opening photograph is a separate detail crop.
   4. To reorder a stop, move its whole GALLERY START through GALLERY END block.
      Keep figure and section ids stable so comparisons, bookmarks, and detail views follow.
   5. OPTIONAL DETAIL marks removable enhancements. To edit spacing or colors open styles.css.
@@ -77,6 +77,14 @@
     </div>
     <a class="enter" href="#rumpelstiltskin">Enter the spinning room</a>
   </div>
+  <!-- EDIT WORDING: The exhibition statement. This is where the museum states its message. -->
+  <section class="exhibit-intro" aria-labelledby="about-title">
+    <p class="place" id="about-title">About this exhibition</p>
+    <p>Every picture of paradise is someone’s wish: a reunion, a full harvest, a day without hard work. Folktales are
+      the stories that follow a wish to its end and ask who pays for it. This exhibition begins with two folktales and
+      Ursula K. Le Guin’s “The Ones Who Walk Away from Omelas,” then opens onto 50,000 years of imagined paradise.</p>
+    <p class="message">Before you call a world perfect, ask whose happiness you are seeing, and who paid for it.</p>
+  </section>
   <nav id="story-route" class="story-index" aria-label="Main story route">
     <span class="route-title">Three stories, in order</span>
     <a href="#rumpelstiltskin">Rumpelstiltskin</a><a href="#mongoose">The Brahmin’s Wife and the Mongoose</a><a
@@ -101,19 +109,22 @@
         </figure>
         <div class="story-label">
           <!-- EDIT WORDING: The visible wall label. -->
-          <p>The wheel is still. The daughter is sitting in her chair.
-            Yet, a strange looking man holding a lantern low knocks and opens the doorway.
-            By morning the king expects every bundle of straw at her feet to be gold.
-            If you were the daughter, what do you think that open door might promise?
-            Is it an aid offered just in time? Or is it a well planned trap?</p>
+          <p>The wheel is still and the daughter sits in her chair. A small man holding a lantern has opened the door.
+            By morning the king expects every bundle of straw at her feet to be gold. If you were the daughter, what
+            would that open door promise? Help arriving just in time, or a trap?</p>
           <details class="story-turn">
             <summary>What does the gold cost her?</summary>
-            <p>First her necklace, then her ring. On the third night she has nothing left to offer. The little man asks
-              for her first child if she becomes queen. The king gets his gold each morning without ever having to hear
-              the bargain.</p>
-            <p>Later, learning the little man’s name lets the queen keep her child. Look back at the open door. What
-              kind of rescue did it seem to promise the first time?</p>
+            <p>First her necklace, then her ring. On the third night she has nothing left, so the little man asks for her
+              first child if she becomes queen. Folktales often work this way: a wish is granted three times, and the
+              price grows each time. The king gets his gold every morning and never hears the bargain.</p>
           </details>
+          <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
+          <aside class="curator-note">
+            <p class="note-label">Curator’s note</p>
+            <p>If I were locked in that room, I’d be relieved to see someone holding a lantern at the door. I chose this
+              illustration because the man looks like help. I wanted you to feel that relief before learning his price.
+              The same night that makes the king rich puts the daughter’s child at risk.</p>
+          </aside>
           <!-- EDIT CREDIT: The label paraphrases this edition. -->
           <a class="text-source" href="https://sites.pitt.edu/~dash/grimm055.html">Read the Grimms’ tale</a>
         </div>
@@ -136,21 +147,29 @@
       </figure>
       <div class="threshold-label">
         <!-- EDIT WORDING: The wall label stays visible. Only the second view opens. -->
-        <p>The mongoose has its head down and its front paws planted apart. In the tale it runs to meet the woman as she
-          returns with her water jar. There is blood on its mouth. She can see the animal from the doorway. She cannot
-          see her baby. What do you think she fears?</p>
+        <p>The mongoose lowers its head, paws planted apart. In the tale it runs to meet the woman as she comes home with
+          her water jar. There is blood on its mouth. From the doorway she can see the animal, but not her baby. What do
+          you think she fears?</p>
         <details class="story-turn">
           <summary>See the rest of the plate</summary>
           <figure>
             <img loading="lazy" src="assets/images/mongoose-and-cobra.png"
               alt="The same mongoose faces a coiled cobra on the right-hand side of the plate.">
-            <figcaption>Indian grey mongoose and cobra · Louis Sargent, 1909. The plate shows the two animals. The
-              doorway, water jar, and child come from the folktale.</figcaption>
+            <figcaption>Mongoose and cobra · Louis Sargent, 1909. The doorway, water jar, and child come from the
+              folktale.</figcaption>
           </figure>
-          <p>She brings the heavy water jar down on the mongoose and kills it. Only then does she go inside. Her child
-            is asleep. The snake lies dead beside the cradle. The blood she saw was real. What did she supply from her
-            own fear?</p>
+          <p>She brings the jar down and kills the mongoose. Inside, her child is asleep, and a dead snake lies beside
+            the cradle. The blood was real. Her conclusion came from her fear. The Panchatantra places this tale in its
+            book on ill-considered action. Like many folktales, it was told to teach a lesson: look before you act.</p>
         </details>
+        <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
+        <aside class="curator-note">
+          <p class="note-label">Curator’s note</p>
+          <p>I cropped the plate so you would stand where the wife stands and see only part of the scene. In folktales,
+            an animal can show you the rules of a world at a glance. Here one detail, the blood, is enough for her to
+            decide everything. I put this room before Omelas because the next room asks you to judge a happy crowd at
+            first sight.</p>
+        </aside>
         <!-- EDIT CREDIT: Both views come from one public-domain plate. -->
         <p class="text-source"><a
             href="https://commons.wikimedia.org/wiki/File:Indiangreymongoosesargeant.png">Public-domain plate and crop
@@ -172,9 +191,9 @@
         <figcaption>David Teniers the Younger, <cite>Peasants Dancing and Feasting</cite>, ca. 1660.</figcaption>
         <div class="work-note">
           <!-- EDIT WORDING: This note appears directly below the artwork. -->
-          <p>Follow the joined hands near the front of the dance. At the right, people have found seats at a table. This
-            Flemish village gives us a crowd to look through as we enter Le Guin’s imagined city. If you joined the
-            gathering, who would you sit beside?</p>
+          <p>Follow the joined hands at the front of the dance. At the right, people have found seats at a table. Le Guin
+            lets us build her city’s festival in our heads before she tells us anything else. This Flemish village gives
+            us a crowd to look through. If you joined in, who would you sit beside?</p>
           <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
           <p>Oil on canvas. The Metropolitan Museum of Art, Open Access (CC0). <a
               href="https://www.metmuseum.org/art/collection/search/437779">Painting record</a> · <a
@@ -184,44 +203,28 @@
       <!-- OPTIONAL DETAIL: Keep the condition closed on entry so visitors see the festival first. -->
       <details class="reveal" id="condition">
         <summary>What makes this happiness possible?</summary>
-        <p>The city’s happiness depends on one child kept alone in misery. Some citizens walk away. The child stays.</p>
-        <figure id="room-art">
-          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
-          <img loading="lazy" decoding="async" src="assets/images/omelas-room.jpg?edition=archive-1"
-            alt="Small figures occupy a projecting platform beneath vast arches, with bridges and ropes crossing the dark interior.">
-          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
-          <figcaption>Giovanni Battista Piranesi, <cite>Prisoners on a Projecting Platform</cite>, ca. 1749–50.
-          </figcaption>
-          <div class="work-note">
-            <!-- EDIT WORDING: This note appears directly below the artwork. -->
-            <p>The platform juts out into the light. Look how small a prisoner becomes beside that arch. Piranesi
-              imagined a vast prison. Le Guin gives the child a single cramped room and tells us that the people outside
-              know it is there. Go back to the dance. Where does your eye land now?</p>
-            <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
-            <p>Etching from <cite>Imaginary Prisons</cite>. The Metropolitan Museum of Art, Open Access (CC0). <a
-                href="https://www.metmuseum.org/art/collection/search/362671">Print record</a> · <a
-                href="https://www.ursulakleguin.com/the-ones-who-walk-away-from-omelas">Le Guin’s story</a>.</p>
-          </div>
-        </figure>
+        <p>The city’s happiness depends on one child kept alone in a dark room. Every citizen knows the child is there.
+          Some walk away. The child stays.</p>
+        <p>This is the spinning room’s bargain made by a whole city: one person pays so everyone else can have the gold.
+          But Le Guin breaks a folktale rule. The Panchatantra tells you its lesson. Omelas never tells you whether the
+          ones who walk away are right. You decide.</p>
+        <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
+        <aside class="curator-note">
+          <p class="note-label">Curator’s note</p>
+          <p>I left out a picture of the child’s room on purpose. Le Guin describes it in words, and I wanted the
+            festival to be the only image you see. When you go back, the dancers haven’t changed. Only what you know
+            has. The first time you saw the dance, whose happiness were you picturing?</p>
+        </aside>
         <a href="#festival-art" id="return-festival">Look at the festival again</a>
       </details>
     </section>
     <!-- GALLERY END: The price of happiness -->
 
-    <!-- GALLERY START: After Omelas -->
-    <section class="gallery" id="panga" aria-labelledby="panga-title">
-      <p class="place">After Omelas · Inside the Citadel</p>
-      <h2 id="panga-title">A walk through the Presidium</h2>
-      <figure id="panga-art">
-          <img loading="lazy" decoding="async" src="https://cdn.mos.cms.futurecdn.net/8CUCvvum8TARv5Q2CbsFUW.jpg" alt="Trees and water run between bridges inside the Citadel’s Presidium.">
-          <figcaption><strong>The Presidium</strong> · <cite>Mass Effect</cite>, 2007<br><a href="https://www.pcgamer.com/mass-effects-citadel-is-one-of-the-best-virtual-cities-bioware-has-ever-created/">BioWare game image via PC Gamer</a></figcaption>
-        </figure>
-      <p class="question">If you walked away from Omelas and arrived here, what would make you stay?</p>
-      <div class="work-note"><p>Someone chose to give a space station trees, water, and room to walk. Most Citadel residents live in the Wards. Whose day have you pictured after a walk through this garden?</p><p><a href="https://masseffect.fandom.com/wiki/Presidium">Explore the Presidium and the Wards</a></p></div>
-    </section>
-    <!-- GALLERY END: After Omelas -->
     <nav class="timeline" id="tour" aria-label="Other visions of paradise">
       <h2>Other visions of paradise</h2>
+      <!-- EDIT WORDING: Bridge from the three stories into the historical collection. -->
+      <p class="bridge">Every room ahead shows someone’s wish for a better world. Bring the stories with you: Who is
+        working? Who is missing? Who paid?</p>
       <div class="route">
         <svg aria-hidden="true" focusable="false">
           <path></path>
@@ -287,8 +290,8 @@
           <div class="work-note">
             <!-- EDIT WORDING: This note appears directly below the artwork. -->
             <p>Follow a row of wedges across the clay. These marks preserve a poem about Dilmun, where a wolf leaves the
-              lambs in peace. Even this land needs fresh water. When water rises from the ground, its fields at last
-              yield grain.</p>
+              lambs in peace. As with the mongoose, an animal shows you the rules of this world at a glance. Even this
+              land needs fresh water. When water rises from the ground, its fields at last yield grain.</p>
             <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
             <p>Ancient scribe unidentified. Penn Museum, CBS4561. Obverse photograph, cropped from plate V in Stephen
               Langdon’s 1915 publication; public domain. <a
@@ -433,7 +436,8 @@
           <div class="work-note">
             <!-- EDIT WORDING: This note appears directly below the artwork. -->
             <p>A stream winds between the mountains. Follow it from the right with Tao Qian’s fisherman to a village
-              sheltered from generations of upheaval. When he tries to come back, he cannot find the way.</p>
+              sheltered from generations of upheaval. When he tries to come back, he cannot find the way. Like many
+              folktales, the story lets a traveler find a hidden world only once.</p>
             <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
             <p>Zhang Hong, ink and color on paper. <a href="https://www.metmuseum.org/art/collection/search/73650">The
                 Metropolitan Museum of Art</a>. Public domain. Detail views use the same work.</p>
@@ -524,26 +528,50 @@
       </section>
       <!-- GALLERY END: A garden and an island -->
 
+      <!-- GALLERY START: After Omelas -->
+    <section class="gallery" id="panga" aria-labelledby="panga-title">
+      <p class="place">After Omelas · Inside the Citadel</p>
+      <h2 id="panga-title">A walk through the Presidium</h2>
+      <figure id="panga-art">
+          <img loading="lazy" decoding="async" src="https://images3.alphacoders.com/136/1367791.png" alt="Café tables overlook a waterway and stepped gardens beneath the elevated bridges of the Presidium.">
+          <figcaption><strong>The Presidium Commons</strong> · <cite>Mass Effect 3</cite><br><a href="https://wall.alphacoders.com/big.php?i=1367791">BioWare game image via Alpha Coders</a></figcaption>
+        </figure>
+      <p class="question">If you walked away from Omelas and arrived here, what would make you stay?</p>
+      <div class="work-note"><p>Choose a seat on the terrace. What would you see from your table? Most Citadel residents live in the Wards. Whose day have you pictured after a walk through this garden?</p><p><a href="https://masseffect.fandom.com/wiki/Presidium">Explore the Presidium and the Wards</a></p></div>
+    </section>
+    <!-- GALLERY END: After Omelas -->
+
       <!-- GALLERY START: Two stations -->
-      <section class="gallery" id="ladyland" data-stop="Two space stations" data-era="2007–2014" aria-labelledby="ladyland-title">
+      <section class="gallery" id="ladyland" data-stop="Two space stations" data-era="2012–2014" aria-labelledby="ladyland-title">
         <p class="place">Mass Effect · Interstellar</p>
         <h2 id="ladyland-title">Two places to call home</h2>
         <div class="pair city-pair">
-          <figure id="ladyland-art">
-          <img loading="lazy" decoding="async" src="https://cdn.mos.cms.futurecdn.net/7SveZJeTmhJdiheMTKfjDM.jpg" alt="Spacecraft approach the Citadel’s illuminated docking area against a violet sky.">
-          <figcaption><strong>The Citadel</strong> · <cite>Mass Effect</cite>, 2007<br><a href="https://www.gamesradar.com/mass-effect-keeper-locations/">BioWare game image via GamesRadar+</a></figcaption>
-        </figure>
+          <div>
+            <figure id="ladyland-art">
+              <img loading="lazy" src="assets/images/citadel-exterior.png" alt="The illuminated arms of the Citadel stretch out from a ring above Earth, surrounded by Reapers.">
+              <figcaption><strong>The Citadel from orbit</strong> · <cite>Mass Effect 3</cite>, 2012<br><a href="https://picfiles.alphacoders.com/536/thumb-1920-536004.png">BioWare game image via Alpha Coders</a></figcaption>
+            </figure>
+            <details>
+              <summary>Step inside the Citadel</summary>
+              <figure>
+                <img loading="lazy" src="assets/images/citadel-garden.jpg" alt="Walkways and trees surround fountains beneath the Citadel’s elevated bridges.">
+                <figcaption>Inside the Presidium · <cite>Mass Effect</cite><br><a href="https://www.gameskinny.com/wp-content/uploads/gameskinnyc/s/e/e/seetz-6e4c6.jpg">BioWare game image via GameSkinny</a></figcaption>
+              </figure>
+            </details>
+          </div>
           <figure id="cooper-station">
-          <img loading="lazy" decoding="async" src="https://i.stack.imgur.com/csEpF.jpg" alt="Two people walk toward a white farmhouse while rows of crops curve up the station wall behind it.">
-          <figcaption><strong>Cooper Station</strong> · <cite>Interstellar</cite>, 2014<br><a href="https://scifi.stackexchange.com/questions/181274/how-did-cooper-station-sustain-agriculture">Film frame via Science Fiction &amp; Fantasy Stack Exchange</a></figcaption>
-        </figure>
+            <img loading="lazy" src="assets/images/cooper-station-west.jpg" alt="A farmhouse sits among crops that climb the curved walls of Cooper Station toward a sunlit circular opening.">
+            <figcaption><strong>Cooper Station</strong> · <cite>Interstellar</cite>, 2014<br>Concept art by Nathaniel West · <a href="https://x.com/TheSpaceshipper/status/1430855665665314822">View the credited artwork</a></figcaption>
+          </figure>
         </div>
-        <div class="work-note"><p>You’ve walked through the Citadel’s garden. From the docks, try to pick out where someone might live. On Cooper Station, the farmhouse is easy to spot. Follow the fields behind it until the ground curves overhead.</p></div>
+        <div class="work-note"><p>Pick one light on an arm of the Citadel. What do you imagine someone is doing there? Now look past the farmhouse on Cooper Station. How far can you follow the fields before the ground becomes the ceiling?</p></div>
         <p class="question">Would you rather live in Night City or on Cooper Station?</p>
         <div class="work-note"><p>Picture an ordinary Tuesday in each place. What difference would the technology make to your day? Does more advanced technology make a society better? When you think, “I want to live there,” whose life are you imagining?</p></div>
         <a href="#night-city">Look at the entrance cities again</a>
       </section>
       <!-- GALLERY END: Two stations -->
+
+      
 
     </div>
   </main>
