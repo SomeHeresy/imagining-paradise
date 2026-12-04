@@ -210,3 +210,16 @@ footer { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
 .city-pair details { margin-top: 1rem; }
 .city-pair details figure { margin-block: 1rem; }
 
+.gallery-bridge, .extended {
+  max-width: 100rem;
+  margin: 3rem auto;
+  padding-inline: var(--page-margin);
+}
+.gallery-bridge { max-width: 66ch; font: italic 1.25rem/1.5 var(--serif); }
+.extended > summary { cursor: pointer; text-decoration: underline; text-underline-offset: .3em; }
+.extended .gallery { padding-inline: 0; }
+#omelas .reveal { margin-top: 2rem; }
+#room-art { max-width: 52rem; }
+#room-art img { max-height: 70vh; object-fit: contain; }
+.gallery > p:not(.place, .question) { max-width: 62ch; }
+.exhibit-intro .enter { margin-top: 1rem; }

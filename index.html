@@ -15,7 +15,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4ed">
   <meta name="description"
-    content="An image-led exhibition of the worlds people have imagined, from ancient Dilmun to Cooper Station.">
+    content="Two folktales and a visit to Omelas ask whose life we picture when we imagine a perfect world.">
   <title>Imagining Paradise: From Heaven to Utopia and Beyond</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -29,10 +29,10 @@
 </head>
 
 <body id="entrance">
-  <a class="skip-link" href="#story-route">Skip to the stories</a>
+  <a class="skip-link" href="#about">Skip to the exhibition statement</a>
   <header class="mast">
     <a href="#entrance" class="wordmark">Imagining Paradise</a>
-    <a href="#tour">Collection timeline</a>
+    <a href="#story-route">Exhibition route</a>
   </header>
   <div class="hero">
     <div class="intro">
@@ -75,20 +75,20 @@
         </details>
       </div>
     </div>
-    <a class="enter" href="#rumpelstiltskin">Enter the spinning room</a>
+    <a class="enter" href="#about">Enter the exhibition</a>
   </div>
   <!-- EDIT WORDING: The exhibition statement. This is where the museum states its message. -->
-  <section class="exhibit-intro" aria-labelledby="about-title">
-    <p class="place" id="about-title">About this exhibition</p>
-    <p>Every picture of paradise is someone’s wish: a reunion, a full harvest, a day without hard work. Folktales are
-      the stories that follow a wish to its end and ask who pays for it. This exhibition begins with two folktales and
-      Ursula K. Le Guin’s “The Ones Who Walk Away from Omelas,” then opens onto 50,000 years of imagined paradise.</p>
-    <p class="message">Before you call a world perfect, ask whose happiness you are seeing, and who paid for it.</p>
+  <section id="about" class="exhibit-intro" aria-labelledby="about-title">
+    <h2 id="about-title">Whose window did you choose?</h2>
+    <p>When I pictured living in Night City, I gave myself a window high above the traffic. I didn’t picture the walk home through the alley below it. Both views belong to the same city. What made me think the first one would be mine?</p>
+    <p class="message">When we imagine a perfect society, whose happiness can we see? Whose work, risk, or loss might be outside the picture?</p>
+    <p>Two folktales begin with someone looking through a doorway. Take a look with them before you join the festival in Ursula K. Le Guin’s <cite>The Ones Who Walk Away from Omelas</cite>.</p>
+    <a class="enter" href="#rumpelstiltskin">Enter the spinning room</a>
   </section>
   <nav id="story-route" class="story-index" aria-label="Main story route">
-    <span class="route-title">Three stories, in order</span>
+    <span class="route-title">Follow the exhibition</span>
     <a href="#rumpelstiltskin">Rumpelstiltskin</a><a href="#mongoose">The Brahmin’s Wife and the Mongoose</a><a
-      href="#omelas">Omelas</a>
+      href="#omelas">Omelas</a> <a href="#tour">Historical gallery</a> <a href="#ladyland">Two space stations</a>
   </nav>
   <main>
     <!-- GALLERY START: Rumpelstiltskin -->
@@ -110,13 +110,11 @@
         <div class="story-label">
           <!-- EDIT WORDING: The visible wall label. -->
           <p>The wheel is still and the daughter sits in her chair. A small man holding a lantern has opened the door.
-            By morning the king expects every bundle of straw at her feet to be gold. If you were the daughter, what
+            The king has locked her in. If she cannot spin the straw into gold by morning, he says she will die. If you were the daughter, what
             would that open door promise? Help arriving just in time, or a trap?</p>
           <details class="story-turn">
             <summary>What does the gold cost her?</summary>
-            <p>First her necklace, then her ring. On the third night she has nothing left, so the little man asks for her
-              first child if she becomes queen. Folktales often work this way: a wish is granted three times, and the
-              price grows each time. The king gets his gold every morning and never hears the bargain.</p>
+            <p>He spins the straw for her necklace the first night and her ring the second. The king sends her back to a bigger room each time. By the third night she has nothing left to give, so she promises her first child. Later, as queen, she discovers the little man’s name and keeps her child. Look at what repeats in those three nights. Each morning the king sees more gold. Only the daughter knows how much closer she came to losing someone.</p>
           </details>
           <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
           <aside class="curator-note">
@@ -158,17 +156,12 @@
             <figcaption>Mongoose and cobra · Louis Sargent, 1909. The doorway, water jar, and child come from the
               folktale.</figcaption>
           </figure>
-          <p>She brings the jar down and kills the mongoose. Inside, her child is asleep, and a dead snake lies beside
-            the cradle. The blood was real. Her conclusion came from her fear. The Panchatantra places this tale in its
-            book on ill-considered action. Like many folktales, it was told to teach a lesson: look before you act.</p>
+          <p>She thinks the mongoose has killed her baby and throws her full water jar at it, killing it. Inside, her child is asleep beside a dead snake. The mongoose got blood on its mouth protecting the baby. So the woman saw something real. It was the story she told herself about that blood that went wrong.</p>
         </details>
         <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
         <aside class="curator-note">
           <p class="note-label">Curator’s note</p>
-          <p>I cropped the plate so you would stand where the wife stands and see only part of the scene. In folktales,
-            an animal can show you the rules of a world at a glance. Here one detail, the blood, is enough for her to
-            decide everything. I put this room before Omelas because the next room asks you to judge a happy crowd at
-            first sight.</p>
+          <p>I cropped an animal illustration so you could stand at the doorway with her. Think back to the skyline. How much of the life you pictured came from the image, and how much did you fill in yourself?</p>
         </aside>
         <!-- EDIT CREDIT: Both views come from one public-domain plate. -->
         <p class="text-source"><a
@@ -176,7 +169,7 @@
             source</a> · <a href="https://sites.pitt.edu/~dash/panchatantra.html">Read the Panchatantra tale</a></p>
       </div>
     </section>
-    <!-- GALLERY END: The Brahmin’s Wife and the Mongoose -->
+    <p class="gallery-bridge">The king can count the gold without knowing its price. The woman can see the blood without knowing where it came from. What happens when we make a judgment like that about a whole city?</p>
     <!-- GALLERY START: The price of happiness
        Move this section and its closing comment together. Keep its id for bookmarks. -->
     <section class="gallery" id="omelas" data-stop="Omelas" data-era="1973" aria-labelledby="omelas-title">
@@ -203,37 +196,112 @@
       <!-- OPTIONAL DETAIL: Keep the condition closed on entry so visitors see the festival first. -->
       <details class="reveal" id="condition">
         <summary>What makes this happiness possible?</summary>
-        <p>The city’s happiness depends on one child kept alone in a dark room. Every citizen knows the child is there.
-          Some walk away. The child stays.</p>
-        <p>This is the spinning room’s bargain made by a whole city: one person pays so everyone else can have the gold.
-          But Le Guin breaks a folktale rule. The Panchatantra tells you its lesson. Omelas never tells you whether the
-          ones who walk away are right. You decide.</p>
-        <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
-        <aside class="curator-note">
-          <p class="note-label">Curator’s note</p>
-          <p>I left out a picture of the child’s room on purpose. Le Guin describes it in words, and I wanted the
-            festival to be the only image you see. When you go back, the dancers haven’t changed. Only what you know
-            has. The first time you saw the dance, whose happiness were you picturing?</p>
-        </aside>
+        <figure id="room-art">
+          <img loading="lazy" src="assets/images/omelas-room.jpg" alt="Small figures stand on a projecting platform beneath dark arches crossed by ropes and bridges.">
+          <figcaption>Giovanni Battista Piranesi, <cite>Prisoners on a Projecting Platform</cite>, ca. 1749–50. <a href="https://www.metmuseum.org/art/collection/search/362671">The Metropolitan Museum of Art, public domain</a>.</figcaption>
+        </figure>
+        <p>It takes a moment to find a person among Piranesi’s arches. I chose his imagined prison for that feeling of confinement. Le Guin gives the child an even smaller space, a locked room where it sits alone. The people of Omelas learn that all the good things they enjoy depend on leaving this child in misery.</p>
+        <p>The king could enjoy the gold without hearing the bargain. The people dancing here know its price. Some stay and some walk away. Discovering a name saved the queen’s child, but Le Guin gives us no moment when leaving frees this one.</p>
+        <aside class="curator-note"><p class="note-label">Back at the festival</p><p>Look again at the place you chose in the crowd. The dancers are still holding hands. What does it feel like to stand beside them now? When you first pictured a life in Omelas, who did you give yourself the chance to be?</p></aside>
         <a href="#festival-art" id="return-festival">Look at the festival again</a>
       </details>
     </section>
     <!-- GALLERY END: The price of happiness -->
 
     <nav class="timeline" id="tour" aria-label="Other visions of paradise">
-      <h2>Other visions of paradise</h2>
+      <h2>Different ways of imagining paradise</h2>
       <!-- EDIT WORDING: Bridge from the three stories into the historical collection. -->
-      <p class="bridge">Every room ahead shows someone’s wish for a better world. Bring the stories with you: Who is
-        working? Who is missing? Who paid?</p>
+      <p class="bridge">What would a better life actually look like? A fisherman finds a village sheltered from war. A painter imagines meeting people he loves again. A writer maps an island where people organize daily life differently. Bring the question from Omelas with you. What can you learn about a life by looking at its picture?</p>
       <div class="route">
         <svg aria-hidden="true" focusable="false">
           <path></path>
         </svg>
         <ol></ol>
       </div>
-      <noscript><a href="#before-writing">Visit the collection</a></noscript>
+      <noscript><a href="#peach-blossom-spring">Visit the village</a></noscript>
     </nav>
     <div class="historical-collection">
+      <!-- GALLERY START: A village beyond the stream
+       Move this section and its closing comment together. Keep its id for bookmarks. -->
+      <section class="gallery" id="peach-blossom-spring" data-stop="Peach Blossom Spring" data-era="Early 5th century"
+        aria-labelledby="peach-blossom-spring-title">
+        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+        <p class="place">China · Early fifth-century story · Handscroll painted in 1638</p>
+        <h2 id="peach-blossom-spring-title">A village beyond the stream</h2>
+        <figure id="peach-art">
+          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+          <img loading="lazy" decoding="async" src="assets/images/peach-blossom-spring-full.jpg"
+            alt="A winding stream leads a fisherman through mountain scenery toward a farming community.">
+          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+          <figcaption>Peach Blossom Spring · Zhang Hong, 1638</figcaption>
+          <div class="work-note">
+            <!-- EDIT WORDING: This note appears directly below the artwork. -->
+            <p>A stream winds between the mountains. Follow it from the right with Tao Qian’s fisherman to a village
+              sheltered from generations of upheaval. When he tries to come back, he cannot find the way. He only gets one visit. If someone born in the village told the story, which parts of an ordinary day would they remember?</p>
+            <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
+            <p>Zhang Hong, ink and color on paper. <a href="https://www.metmuseum.org/art/collection/search/73650">The
+                Metropolitan Museum of Art</a>. Public domain. Detail views use the same work.</p>
+          </div>
+        </figure>
+        <!-- OPTIONAL DETAIL: Reads the full image from the figure above. -->
+        <div data-scroll="peach-art"></div>
+      </section>
+      <!-- GALLERY END: A village beyond the stream -->
+
+<!-- GALLERY START: A garden and an island
+       Move this section and its closing comment together. Keep its id for bookmarks. -->
+      <section class="gallery" id="garden-and-island" data-stop="Paradise &amp; Utopia" data-era="1445–1516"
+        aria-labelledby="garden-and-island-title">
+        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+        <p class="place">Siena, 1445 · Louvain, 1516</p>
+        <h2 id="garden-and-island-title">A garden and an island</h2>
+        <div class="pair">
+          <figure id="paradise-art">
+            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+            <img loading="lazy" decoding="async" src="assets/images/paradise.jpg"
+              alt="Pairs of figures embrace among fruit trees, flowers, animals, and angels.">
+            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+            <figcaption>Paradise · Giovanni di Paolo, Siena, 1445</figcaption>
+            <div class="work-note">
+              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+              <p>Arms reach across the flower beds. Once set at the foot of a Sienese altarpiece, this small panel
+                brings visitors close enough to see paradise one reunion at a time.</p>
+              <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
+              <p>Giovanni di Paolo, tempera and gold. <a
+                  href="https://www.metmuseum.org/art/collection/search/436512">The Metropolitan Museum of Art</a>,
+                object 06.1046. Public domain, The Met Open Access (CC0).</p>
+            </div>
+          </figure>
+          <figure id="utopia-art">
+            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+            <img loading="lazy" decoding="async" src="assets/images/utopia-map.jpg"
+              alt="A woodcut island with settlements and ships, surrounded by water.">
+            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+            <figcaption>The island of Utopia · Louvain, 1516</figcaption>
+            <div class="work-note">
+              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+              <p>Ships sit off the coast of More’s island. The map appeared opposite an invented alphabet in the first
+                edition of Utopia. From this height you can make out the settlements. What can you tell about a person
+                who lives in one?</p>
+              <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
+              <p>Anonymous woodcut, first edition. Public-domain facsimile via <a
+                  href="https://theopenutopia.org/look/">The Open Utopia</a>. <a
+                  href="https://library.georgetown.edu/exhibition/500-years-utopia">Georgetown’s first-edition
+                  exhibition</a>.</p>
+            </div>
+          </figure>
+        </div>
+        <div data-crop="paradise-art" data-x="48" data-y="52" data-label="Inspect an embrace"></div>
+        <div data-crop="utopia-art" data-x="48" data-y="44" data-label="Inspect the island’s settlements"></div>
+        <!-- OPTIONAL DETAIL: This comparison reuses two figure ids in order. To add another,
+         copy the div, change the ids to the two figures you want, and keep their order.
+         Remove this div to remove this comparison. The original works remain in the tour. -->
+        <div data-compare="peach-art utopia-art" data-label="Compare the village and the island"></div>
+        <p class="question">Where would you look for happiness in each picture?</p>
+      </section>
+      <!-- GALLERY END: A garden and an island -->
+    </div>
+    <details class="extended" id="extended"><summary>Explore more historical visions of paradise</summary>
       <!-- GALLERY START: Before writing
        Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="before-writing" data-stop="Sulawesi cave art" data-era="≥51,200 years ago"
@@ -270,11 +338,11 @@
                 href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
           </figure>
         </details>
-        <p class="question">We can recognize a story. What its makers imagined as paradise remains unknown.</p>
+        <p class="question">These marks survive. What their makers thought about a better world is unknown.</p>
       </section>
       <!-- GALLERY END: Before writing -->
 
-      <!-- GALLERY START: When the wolf lets the lamb graze
+<!-- GALLERY START: When the wolf lets the lamb graze
        Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="dilmun" data-stop="Dilmun" data-era="1900–1600 BCE" aria-labelledby="dilmun-title">
         <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
@@ -303,7 +371,7 @@
       </section>
       <!-- GALLERY END: When the wolf lets the lamb graze -->
 
-      <!-- GALLERY START: The good life
+<!-- GALLERY START: The good life
        Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="the-good-life" data-stop="Egypt, Greece &amp; India"
         data-era="2nd–1st millennium BCE" aria-labelledby="the-good-life-title">
@@ -371,7 +439,7 @@
       </section>
       <!-- GALLERY END: The good life -->
 
-      <!-- GALLERY START: A promise of paradise
+<!-- GALLERY START: A promise of paradise
        Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="a-promise" data-stop="Early Christian paradise" data-era="1st century CE"
         aria-labelledby="a-promise-title">
@@ -420,35 +488,7 @@
       </section>
       <!-- GALLERY END: A promise of paradise -->
 
-      <!-- GALLERY START: A village beyond the stream
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
-      <section class="gallery" id="peach-blossom-spring" data-stop="Peach Blossom Spring" data-era="Early 5th century"
-        aria-labelledby="peach-blossom-spring-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
-        <p class="place">China · Early fifth-century story · Handscroll painted in 1638</p>
-        <h2 id="peach-blossom-spring-title">A village beyond the stream</h2>
-        <figure id="peach-art">
-          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
-          <img loading="lazy" decoding="async" src="assets/images/peach-blossom-spring-full.jpg"
-            alt="A winding stream leads a fisherman through mountain scenery toward a farming community.">
-          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
-          <figcaption>Peach Blossom Spring · Zhang Hong, 1638</figcaption>
-          <div class="work-note">
-            <!-- EDIT WORDING: This note appears directly below the artwork. -->
-            <p>A stream winds between the mountains. Follow it from the right with Tao Qian’s fisherman to a village
-              sheltered from generations of upheaval. When he tries to come back, he cannot find the way. Like many
-              folktales, the story lets a traveler find a hidden world only once.</p>
-            <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
-            <p>Zhang Hong, ink and color on paper. <a href="https://www.metmuseum.org/art/collection/search/73650">The
-                Metropolitan Museum of Art</a>. Public domain. Detail views use the same work.</p>
-          </div>
-        </figure>
-        <!-- OPTIONAL DETAIL: Reads the full image from the figure above. -->
-        <div data-scroll="peach-art"></div>
-      </section>
-      <!-- GALLERY END: A village beyond the stream -->
-
-      <!-- GALLERY START: A garden underfoot
+<!-- GALLERY START: A garden underfoot
        Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="garden-carpet" data-stop="Gardens of paradise" data-era="7th century"
         aria-labelledby="garden-carpet-title">
@@ -474,61 +514,8 @@
         <div data-crop="carpet-art" data-x="50" data-y="50" data-label="Inspect the canals and planting"></div>
       </section>
       <!-- GALLERY END: A garden underfoot -->
-
-      <!-- GALLERY START: A garden and an island
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
-      <section class="gallery" id="garden-and-island" data-stop="Paradise &amp; Utopia" data-era="1445–1516"
-        aria-labelledby="garden-and-island-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
-        <p class="place">Siena, 1445 · Louvain, 1516</p>
-        <h2 id="garden-and-island-title">A garden and an island</h2>
-        <div class="pair">
-          <figure id="paradise-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
-            <img loading="lazy" decoding="async" src="assets/images/paradise.jpg"
-              alt="Pairs of figures embrace among fruit trees, flowers, animals, and angels.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
-            <figcaption>Paradise · Giovanni di Paolo, Siena, 1445</figcaption>
-            <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
-              <p>Arms reach across the flower beds. Once set at the foot of a Sienese altarpiece, this small panel
-                brings visitors close enough to see paradise one reunion at a time.</p>
-              <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
-              <p>Giovanni di Paolo, tempera and gold. <a
-                  href="https://www.metmuseum.org/art/collection/search/436512">The Metropolitan Museum of Art</a>,
-                object 06.1046. Public domain, The Met Open Access (CC0).</p>
-            </div>
-          </figure>
-          <figure id="utopia-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
-            <img loading="lazy" decoding="async" src="assets/images/utopia-map.jpg"
-              alt="A woodcut island with settlements and ships, surrounded by water.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
-            <figcaption>The island of Utopia · Louvain, 1516</figcaption>
-            <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
-              <p>Ships sit off the coast of More’s island. The map appeared opposite an invented alphabet in the first
-                edition of Utopia. From this height you can make out the settlements. What can you tell about a person
-                who lives in one?</p>
-              <!-- EDIT CREDIT: Keep creator, image terms, and the primary source together. -->
-              <p>Anonymous woodcut, first edition. Public-domain facsimile via <a
-                  href="https://theopenutopia.org/look/">The Open Utopia</a>. <a
-                  href="https://library.georgetown.edu/exhibition/500-years-utopia">Georgetown’s first-edition
-                  exhibition</a>.</p>
-            </div>
-          </figure>
-        </div>
-        <div data-crop="paradise-art" data-x="48" data-y="52" data-label="Inspect an embrace"></div>
-        <div data-crop="utopia-art" data-x="48" data-y="44" data-label="Inspect the island’s settlements"></div>
-        <!-- OPTIONAL DETAIL: This comparison reuses two figure ids in order. To add another,
-         copy the div, change the ids to the two figures you want, and keep their order.
-         Remove this div to remove this comparison. The original works remain in the tour. -->
-        <div data-compare="peach-art utopia-art" data-label="Compare the village and the island"></div>
-        <p class="question">Where would you look for happiness in each picture?</p>
-      </section>
-      <!-- GALLERY END: A garden and an island -->
-
-      <!-- GALLERY START: After Omelas -->
+    </details>
+    <!-- GALLERY START: After Omelas -->
     <section class="gallery" id="panga" aria-labelledby="panga-title">
       <p class="place">After Omelas · Inside the Citadel</p>
       <h2 id="panga-title">A walk through the Presidium</h2>
@@ -541,7 +528,7 @@
     </section>
     <!-- GALLERY END: After Omelas -->
 
-      <!-- GALLERY START: Two stations -->
+<!-- GALLERY START: Two stations -->
       <section class="gallery" id="ladyland" data-stop="Two space stations" data-era="2012–2014" aria-labelledby="ladyland-title">
         <p class="place">Mass Effect · Interstellar</p>
         <h2 id="ladyland-title">Two places to call home</h2>
@@ -564,16 +551,17 @@
             <figcaption><strong>Cooper Station</strong> · <cite>Interstellar</cite>, 2014<br>Concept art by Nathaniel West · <a href="https://x.com/TheSpaceshipper/status/1430855665665314822">View the credited artwork</a></figcaption>
           </figure>
         </div>
-        <div class="work-note"><p>Pick one light on an arm of the Citadel. What do you imagine someone is doing there? Now look past the farmhouse on Cooper Station. How far can you follow the fields before the ground becomes the ceiling?</p></div>
-        <p class="question">Would you rather live in Night City or on Cooper Station?</p>
-        <div class="work-note"><p>Picture an ordinary Tuesday in each place. What difference would the technology make to your day? Does more advanced technology make a society better? When you think, “I want to live there,” whose life are you imagining?</p></div>
-        <a href="#night-city">Look at the entrance cities again</a>
+        <div class="work-note"><p>On the Citadel you can imagine taking a seat beside a fountain. On Cooper Station you might choose a house beside the fields. The ground curves up over its roof. Who keeps the water flowing or the air breathable while you sit there?</p></div>
+        <p class="question">Which society would you choose now, the Citadel or Cooper Station?</p>
+        <div class="work-note"><p>Would your answer change if you didn’t know what your position in that society would be? Think of one question you would want answered before you moved.</p></div>
+
       </section>
       <!-- GALLERY END: Two stations -->
-
-      
-
-    </div>
+    <section class="gallery" aria-labelledby="return-title"><h2 id="return-title">Back to your window</h2>
+      <p>At the entrance I picked my window before I thought about who could live behind it. I still like that view. But now I want to know what the person in the alley would show me if they could choose the picture.</p>
+      <p>The next time a city on your screen makes you think, “I want to live there,” whose life are you imagining?</p>
+      <a class="enter" href="#night-city">Look at the opening cities again</a>
+    </section>
   </main>
   <footer><a href="#entrance">Return to the entrance</a><a href="#tour">Revisit a gallery</a></footer>
 </body>
