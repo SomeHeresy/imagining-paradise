@@ -41,13 +41,9 @@ Dates for films and games identify the work. Image capture and repost dates are 
 | The Golden Age | Abraham Bloemaert | 1603 | the-good-life | Agricultural abundance and play | Public domain per Städel record | [Source](https://sammlung.staedelmuseum.de/en/work/the-golden-age) |
 | Works and Days | Hesiod, University of Texas text resource | Ancient Greek text | the-good-life | Golden generation tradition | Text reference | [Source](https://lrc.la.utexas.edu/eieol/grkol/70) |
 | Mahavira as a liberated soul | Unrecorded maker, Gujarat | 15th century | the-good-life | Jain image of liberation | Met Open Access | [Source](https://www.metmuseum.org/art/collection/search/74994) |
-| Bṛhadāraṇyaka Upaniṣad 4.4.6 | Traditional text, IIT Kanpur edition | Ancient text | the-good-life | Desire and rebirth comparison | Text reference | [Source](https://heritage.iitk.ac.in/BRU/4.4.6?script=IAST) |
-| Christ on the Cross between Two Thieves | Philips Galle after Jan van der Straet | Undated | a-promise | The promise to one man | Met Open Access | [Source](https://www.metmuseum.org/art/collection/search/382824) |
-| Luke 23 | Gospel of Luke, USCCB edition | First-century text | a-promise | Promise of paradise | Modern translation copyrighted | [Source](https://bible.usccb.org/bible/luke/23) |
+| Christ on the Cross between Two Thieves | Philips Galle after Jan van der Straet | Undated | a-promise | Figures above and below the crosses | Met Open Access | [Source](https://www.metmuseum.org/art/collection/search/382824) |
 | The Angel Shows Saint John the New Jerusalem | Jean Duvet | Undated in exhibit | a-promise | Heavenly city | Met Open Access | [Source](https://www.metmuseum.org/art/collection/search/386239) |
-| Revelation 21 | John of Patmos, USCCB edition | First-century text | a-promise | Description of the city | Modern translation copyrighted | [Source](https://bible.usccb.org/bible/revelation/21) |
 | Fragment of a Garden Carpet | Unrecorded maker, northwestern Iran or Kurdistan | 18th century | garden-carpet | Waterways in a woven garden | Met Open Access | [Source](https://www.metmuseum.org/art/collection/search/448423) |
-| Qur’an 47:15 | Traditional text, Quranic Arabic Corpus translations | Seventh-century text | garden-carpet | Garden and river comparison | Translation reference | [Source](https://corpus.quran.com/translation.jsp?chapter=47&verse=15) |
 
 ## Writing and genre sources
 
