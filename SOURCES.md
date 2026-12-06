@@ -20,9 +20,8 @@ Dates for films and games identify the work. Image capture and repost dates are 
 | Peach Blossom Spring | Zhang Hong, after the tale by Tao Qian | Painting 1638, tale early fifth century | peach-blossom-spring | Hidden farming village and the visitor’s perspective | Met public domain | [Source](https://www.metmuseum.org/art/collection/search/73650) |
 | Paradise | Giovanni di Paolo | 1445 | garden-and-island | Reunion in a spiritual paradise | Met Open Access | [Source](https://www.metmuseum.org/art/collection/search/436512) |
 | Utopia, first-edition island woodcut | Anonymous illustration for Thomas More | 1516 | garden-and-island | Island settlements viewed from above | Public-domain facsimile | [Source](https://theopenutopia.org/look/) |
-| 500 Years of Utopia | Georgetown University Library | Exhibition about the 1516 edition | garden-and-island | First-edition context | Exhibition text credited | [Source](https://library.georgetown.edu/exhibition/500-years-utopia) |
 | Presidium Commons | BioWare game, image via Alpha Coders | Game 2012 | panga | View from a terrace | Game, film or concept artwork. Reuse permission unconfirmed. | [Source](https://wall.alphacoders.com/big.php?i=1367791) |
-| Presidium | Mass Effect Wiki contributors | Undated | panga | Setting reference for public gardens and the Wards | Community reference | [Source](https://masseffect.fandom.com/wiki/Presidium) |
+| Citadel Station: Wards | BioWare | 2007 | panga | Where most Citadel residents live | Game codex via Mass Effect Database | [Source](https://masseffectdb.wiki/mass-effect/codex/secondary/citadel-and-galactic-government/citadel-station-wards) |
 | Citadel from orbit | BioWare game, image via Alpha Coders | Game 2012 | ladyland | Station exterior | Game, film or concept artwork. Reuse permission unconfirmed. | [Source](https://picfiles.alphacoders.com/536/thumb-1920-536004.png) |
 | Inside the Presidium | BioWare game, image via GameSkinny | Image date unconfirmed | ladyland | Station interior | Game, film or concept artwork. Reuse permission unconfirmed. | [Source](https://www.gameskinny.com/wp-content/uploads/gameskinnyc/s/e/e/seetz-6e4c6.jpg) |
 | Cooper Station concept artwork | Nathaniel West, attribution via The Spaceshipper | Film 2014, artwork date unconfirmed | ladyland | Curved fields and houses | Game, film or concept artwork. Reuse permission unconfirmed. | [Source](https://x.com/TheSpaceshipper/status/1430855665665314822) |
@@ -31,10 +30,9 @@ Dates for films and games identify the work. Image capture and repost dates are 
 
 | Source | Creator | Date | Exhibit | Use | Rights or source status | URL |
 |---|---|---|---|---|---|---|
-| CC BY 4.0 | Creative Commons | 4.0 | before-writing | License for research figures | Attribution required | [Source](https://creativecommons.org/licenses/by/4.0/) |
-| Narrative cave art in Indonesia by 51,200 years ago | Oktaviana et al. | 2024 | before-writing | Dating and color-enhanced photograph, cropped | CC BY 4.0 | [Source](https://www.nature.com/articles/s41586-024-07541-7) |
-| Leang Karampuang tracing, figure 3b | Oktaviana et al. | 2024 | before-writing | Compare the tracing and photograph, cropped | CC BY 4.0 | [Source](https://doi.org/10.1038/s41586-024-07541-7) |
-| Nippur tablet photographic plate | Stephen Langdon publication | 1915 | dilmun | Photograph of literary tablet | Public domain | [Source](https://archive.org/details/sumerianepicofpa00lang/page/n116/mode/1up) |
+| Narrative cave art in Indonesia by 51,200 years ago | Oktaviana et al. | 2024 | before-writing | Dating and color-enhanced photograph, cropped | Adapted from the published figure | [Figure 3](https://www.nature.com/articles/s41586-024-07541-7.pdf#page=4) |
+| Leang Karampuang tracing, figure 3b | Oktaviana et al. | 2024 | before-writing | Compare the tracing and photograph, cropped | Adapted from the published figure | [Figure 3](https://www.nature.com/articles/s41586-024-07541-7.pdf#page=4) |
+| Nippur tablet photographic plate | Stephen Langdon publication | 1915 | dilmun | Photograph of literary tablet | Public domain | [Source](https://upload.wikimedia.org/wikipedia/commons/1/11/Sumerian_epic_of_paradise%2C_the_flood_and_the_fall_of_man_%28IA_sumerianepicofpa00lang%29.pdf) |
 | Nippur tablet object record | Penn Museum | Tablet ca. 1900–1600 BCE | dilmun | Tablet provenance | Object record | [Source](https://collections.penn.museum/collections/object/347491) |
 | Enki and Ninhursanga | Traditional Sumerian poem, ETCSL edition | Ancient text | dilmun | Description of Dilmun | Translation credited | [Source](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.1) |
 | Fields of Iaru | Charles K. Wilkinson after Sennedjem’s tomb | 1922 after ca. 1300–1224 BCE original | the-good-life | Harvest after death | Met Open Access | [Source](https://www.metmuseum.org/art/collection/search/548354) |
