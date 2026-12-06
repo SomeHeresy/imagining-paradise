@@ -1,5 +1,4 @@
-/* EDIT DESIGN: page colours, typography, artwork size, margins and gallery spacing.
-   Set the font stacks here to change the typography throughout the museum. */
+/* 全站共用的颜色、字体和间距。 */
 :root {
   --paper: #faf9f5;
   --ink: #192920;
@@ -109,7 +108,7 @@ dialog .viewer-label { color: var(--secondary); margin-top: .7rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
-/* Opening-room typography and the guided close views. */
+
 .hero .intro .place { color: var(--accent); font: 600 .86rem/1.5 var(--sans); }
 .hero .intro .subtitle { font: clamp(1.4rem,2.6vw,2.7rem)/1.2 var(--serif); letter-spacing: -.032em; }
 .hero .intro .hero-question { font: 1.05rem/1.5 var(--sans); margin-top: clamp(1.5rem,3vw,3rem); }
@@ -128,7 +127,6 @@ dialog .viewer-label { color: var(--secondary); margin-top: .7rem; }
 .matched-panel .inspect-image { grid-template-rows: minmax(0,1fr); }
 footer { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
 
-/* Story rooms: a book plate, its facing label, then a narrower threshold. */
 .hero .intro .hero-question { font-family: var(--serif); font-style: italic; color: var(--accent); }
 .hero .intro .entrance-label { max-width: 38ch; font: inherit; color: var(--ink); }
 .story-index { display: flex; flex-wrap: wrap; gap: .65rem 2.2rem; margin: 0 var(--page-margin); padding: 1.35rem 0; border-block: 1px solid var(--rule); }
@@ -153,7 +151,6 @@ footer { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
   #mongoose .mongoose-study { max-width: 17rem; }
 }
 
-/* The desktop opening is a facing-page spread. On a phone the plate precedes its question. */
 .hero { column-gap: clamp(2rem,4vw,5rem); row-gap: 1.4rem; }
 .hero > .intro:first-child { align-self: end; padding: 0; }
 .hero-art { grid-column: 2; grid-row: 1 / 3; }
@@ -176,7 +173,6 @@ footer { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
   #mongoose .mongoose-study { max-width: min(52%,17rem); }
 }
 
-/* Exhibition statement, curator's notes, and collection bridge */
 .exhibit-intro { max-width: 100rem; margin: 0 auto clamp(2rem,4vw,3.5rem); padding: 0 var(--page-margin); }
 .exhibit-intro > p:not(.place) { max-width: 62ch; font-size: 1.1rem; line-height: 1.6; }
 .exhibit-intro > p + p { margin-top: .9rem; }
@@ -186,8 +182,7 @@ footer { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
 .gallery .reveal > p { max-width: 57ch; margin: .9rem 0; }
 .timeline .bridge { max-width: 52ch; margin: -1rem 0 2.2rem; color: var(--secondary); font-size: 1.05rem; }
 
-
-/* Keep the first choice and its two street-level reveals in reading order. */
+/* Keep each street view below its own skyline. */
 .hero { grid-template-columns: minmax(0, 1fr); }
 .city-invitation h2 { font-size: clamp(1.7rem, 3vw, 3rem); }
 .city-invitation p { margin-top: .5rem; }

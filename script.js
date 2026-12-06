@@ -1,5 +1,4 @@
-/* All artwork, captions, and curatorial writing belong in index.html.
-   This file adds navigation and viewing controls to those existing elements. */
+/* 展品文字放在 index.html。This file handles the interactive controls. */
 (() => {
   "use strict";
 
@@ -36,7 +35,7 @@
       item.append(link);
       list.append(item);
     });
-    // Keep the chronological tab order while laying out alternate rows in reverse.
+    // 第二行从右往左排。Keyboard focus still follows the gallery order.
     const route = list.parentElement;
     const stroke = route.querySelector("path");
     const stops = [...list.children];
@@ -177,7 +176,7 @@
     const status = document.createElement("span");
     status.className = "scroll-status";
     status.setAttribute("aria-live", "polite");
-    // Indices run in traditional reading order: right edge to left edge.
+    // 手卷从右往左读，so detail 0 starts at the right edge.
     let detail = 0;
     let last = 0;
     const previous = button("Previous detail", () => { detail--; position(); });
@@ -222,7 +221,7 @@
     container.append(trigger);
   }
 
-  // The tracing remains a native disclosure when scripts are unavailable.
+  // Without JS, the original details element still opens the tracing.
   function addTracing() {
     const disclosure = document.querySelector("details.tracing");
     const traced = disclosure?.querySelector("figure");

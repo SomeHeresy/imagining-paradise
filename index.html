@@ -1,13 +1,5 @@
 <!doctype html>
-<!-- EDITING GUIDE
-  1. Find a gallery by searching for GALLERY START and its title.
-  2. EDIT WORDING marks visible labels and curator notes.
-  3. EDIT IMAGE marks an img. Copy your picture into assets/images, update src and alt,
-     then update EDIT CREDIT. Use only documented human-made works with a source and reuse terms. The opening photograph is a separate detail crop.
-  4. To reorder a stop, move its whole GALLERY START through GALLERY END block.
-     Keep figure and section ids stable so comparisons, bookmarks, and detail views follow.
-  5. OPTIONAL DETAIL marks removable enhancements. To edit spacing or colors open styles.css.
--->
+
 <html lang="en">
 
 <head>
@@ -37,7 +29,7 @@
   <div class="hero">
     <div class="intro">
       <p class="place">WRITING 45 &nbsp; / &nbsp; VIRTUAL EXHIBITION</p>
-      <!-- EDIT WORDING: The opening title, question, and button. -->
+
       <h1>Imagining <em>Paradise</em></h1>
       <p class="subtitle">From Heaven to Utopia and Beyond</p>
     </div>
@@ -77,7 +69,7 @@
     </div>
     <a class="enter" href="#about">Enter the exhibition</a>
   </div>
-  <!-- EDIT WORDING: The exhibition statement. This is where the museum states its message. -->
+
   <section id="about" class="exhibit-intro" aria-labelledby="about-title">
     <h2 id="about-title">Whose window did you choose?</h2>
     <p>When I first imagined myself living in Night City, I pictured myself looking out from a building high above the traffic. What I didn't really consider was the possibility that I might be someone walking through the alley below it. Both images are showing the same city, but why did I naturally assume that the first view would be mine?</p>
@@ -91,7 +83,7 @@
       href="#omelas">Omelas</a> <a href="#tour">Historical gallery</a> <a href="#ladyland">Two space stations</a>
   </nav>
   <main>
-    <!-- GALLERY START: Rumpelstiltskin -->
+
     <section class="gallery story-room" id="rumpelstiltskin" aria-labelledby="rumpel-title">
       <div class="story-heading">
         <p class="place">Grimms’ folktale · The spinning room</p>
@@ -99,45 +91,42 @@
       </div>
       <div class="print-spread">
         <figure id="miller-art">
-          <!-- EDIT IMAGE: Replace the plate and update its description and credit together. -->
+
           <img loading="lazy" src="assets/images/millers-daughter.jpg"
             alt="The miller’s daughter turns from her spinning wheel toward a small visitor carrying a lantern. Bundles of straw lie at her feet.">
           <figcaption>Anne Anderson, <cite>The Miller’s Daughter</cite>, 1922.</figcaption>
         </figure>
         <div class="story-label">
-          <!-- EDIT WORDING: The visible wall label. -->
+
           <p>What we can see from this illustration is the miller's daughter sitting beside a spinning wheel, while a small man holding a lantern opens the door. She has been locked in this room by the king, and if she cannot turn the straw into gold by the next morning, she will be killed. If you were in the position of the daughter, would you consider this person as someone coming to help you, or would you think there might be something else behind his offer?</p>
           <details class="story-turn">
             <summary>What does the daughter have to give in return for the gold?</summary>
             <p>On the first night, the daughter gives him her necklace in exchange for turning the straw into gold. On the second night, she gives him her ring. The king continues sending her into bigger rooms because he wants more gold. By the third night, she has nothing else to offer, so she has to promise him her first child. Later, after becoming the queen, she manages to discover his name and keep her child. What the king sees every morning is more gold, yet what the daughter experiences throughout these three nights is very different. The wealth that one person receives comes with a cost for another person.</p>
           </details>
-          <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
+
           <aside class="curator-note">
             <p class="note-label">Curator’s note</p>
             <p>If I were locked in that room, I'd be relieved to see someone holding a lantern at the door. The reason I chose this illustration is that the man initially appears to be someone who is coming to help. But after knowing what he wants in return, I think I would look at him very differently. What makes the king wealthier is also what eventually puts the daughter's child at risk.</p>
           </aside>
-          <!-- EDIT CREDIT: The label paraphrases this edition. -->
-          
+
         </div>
       </div>
     </section>
-    <!-- GALLERY END: Rumpelstiltskin -->
 
-    <!-- GALLERY START: The Brahmin’s Wife and the Mongoose -->
     <section class="gallery story-room" id="mongoose" aria-labelledby="mongoose-title">
       <div class="story-heading">
         <p class="place">Panchatantra · The doorway</p>
         <h2 id="mongoose-title">The Brahmin’s Wife and the Mongoose</h2>
       </div>
       <figure class="mongoose-study">
-        <!-- EDIT IMAGE: The first view is the left side of the same plate shown in full below. -->
+        <!-- The first view uses the left side of the full plate below. -->
         <img loading="lazy" src="assets/images/mongoose-detail.png"
           alt="A grey mongoose lowers its head. Its forepaws are planted apart.">
         <figcaption>Indian grey mongoose, detail. Louis Sargent, <cite>Wild Beasts of the World</cite>, 1909.
         </figcaption>
       </figure>
       <div class="threshold-label">
-        <!-- EDIT WORDING: The wall label stays visible. Only the second view opens. -->
+
         <p>In this folktale, the mongoose runs toward the woman when she returns home with her water jar. What the woman can see at this moment is the mongoose with blood on its mouth, but she cannot see what has happened to her baby inside the house. If this was the only information you had access to, what would you think had happened?</p>
         <details class="story-turn">
           <summary>Take a look at what the original image also shows</summary>
@@ -149,7 +138,7 @@
           </figure>
           <p>The woman assumes that the mongoose has killed her baby, so she throws her water jar at the animal and kills it. But when she goes inside, she discovers that her baby is actually safe and that there is a dead snake beside the child. The blood she saw on the mongoose came from its attempt to protect the baby. So what the woman saw wasn't necessarily wrong. The problem was that she made a judgment based on the limited information she had at that moment.</p>
         </details>
-        <!-- EDIT WORDING: Curator’s note, written in your own voice. -->
+
         <aside class="curator-note">
           <p class="note-label">Curator’s note</p>
           <p>The reason I cropped the original illustration is that I want visitors to be in a similar position as the woman in the folktale, where only part of the information is available to them. Now think back to the city images at the entrance. How much of the life you imagined actually came from the image itself, and how much of it was something you assumed on your own?</p>
@@ -158,25 +147,24 @@
       </div>
     </section>
     <p class="gallery-bridge">In Rumpelstiltskin, we see how the benefit received by one person can come with a cost for another. In the mongoose story, we see how incomplete information can lead to a wrong judgment. But what if we apply these two ideas to an entire society instead of just the experiences of individual characters?</p>
-    <!-- GALLERY START: The price of happiness
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
+
     <section class="gallery" id="omelas" data-stop="Omelas" data-era="1973" aria-labelledby="omelas-title">
-      <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
       <p class="place">Ursula K. Le Guin · 1973</p>
       <h2 id="omelas-title">The price of happiness</h2>
       <figure id="festival-art">
-        <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
         <img loading="lazy" decoding="async" src="assets/images/omelas-festival.jpg?edition=archive-1"
           alt="Villagers join hands and dance in front of a large tree, while others gather at a table outside the inn.">
-        <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
         <figcaption>David Teniers the Younger, <cite>Peasants Dancing and Feasting</cite>, ca. 1660.</figcaption>
         <div class="work-note">
-          <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
           <p>What we can see from this painting is a group of people dancing together, while some others are sitting beside a table and enjoying their time. One thing Le Guin does in her story is that she allows readers to imagine what the festival in Omelas might look like before giving them the information about the child. Although this painting is not originally about Omelas, I chose it to give visitors a starting point for their imagination. If you were part of this festival, where would you imagine yourself being?</p>
 
         </div>
       </figure>
-      <!-- OPTIONAL DETAIL: Keep the condition closed on entry so visitors see the festival first. -->
+      <!-- 先看节日，再打开房间。Keep the reveal closed on entry. -->
       <details class="reveal" id="condition">
         <summary>What makes this happiness possible?</summary>
         <figure id="room-art">
@@ -189,11 +177,10 @@
         <a href="#festival-art" id="return-festival">Look at the festival again</a>
       </details>
     </section>
-    <!-- GALLERY END: The price of happiness -->
 
     <nav class="timeline" id="tour" aria-label="Other visions of paradise">
       <h2>Different ways of imagining paradise</h2>
-      <!-- EDIT WORDING: Bridge from the three stories into the historical collection. -->
+
       <p class="bridge">Throughout history, people have had very different ideas of what a better life might look like. For some people, it might be a village that is separated from war. For others, it might be a place where they can reunite with the people they love, or a society where daily life is organized differently. Instead of simply looking at how beautiful these places appear, I want visitors to bring the questions from Omelas with them when exploring these different representations of paradise.</p>
       <div class="route">
         <svg aria-hidden="true" focusable="false">
@@ -204,58 +191,54 @@
       <noscript><a href="#peach-blossom-spring">Visit the village</a></noscript>
     </nav>
     <div class="historical-collection">
-      <!-- GALLERY START: A village beyond the stream
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
+
       <section class="gallery" id="peach-blossom-spring" data-stop="Peach Blossom Spring" data-era="Early 5th century"
         aria-labelledby="peach-blossom-spring-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
         <p class="place">China · Early fifth-century story · Handscroll painted in 1638</p>
         <h2 id="peach-blossom-spring-title">A village beyond the stream</h2>
         <figure id="peach-art">
-          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
           <img loading="lazy" decoding="async" src="assets/images/peach-blossom-spring-full.jpg"
             alt="A winding stream leads a fisherman through mountain scenery toward a farming community.">
-          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
           <figcaption>Peach Blossom Spring · Zhang Hong, 1638</figcaption>
           <div class="work-note">
-            <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
             <p>If we follow the stream between the mountains, we can imagine taking a similar journey as the fisherman in Tao Qian's story. What he discovers is a village that has been separated from the conflicts happening in the outside world. However, after leaving the village, he is unable to find his way back to it. What I find interesting is that we only get to understand this place from the perspective of someone who visited it once. If the story was told by someone who actually grew up in the village, what might they tell us about their everyday life?</p>
 
           </div>
         </figure>
-        <!-- OPTIONAL DETAIL: Reads the full image from the figure above. -->
+
         <div data-scroll="peach-art"></div>
       </section>
-      <!-- GALLERY END: A village beyond the stream -->
 
-<!-- GALLERY START: A garden and an island
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="garden-and-island" data-stop="Paradise &amp; Utopia" data-era="1445–1516"
         aria-labelledby="garden-and-island-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
         <p class="place">Siena, 1445 · Louvain, 1516</p>
         <h2 id="garden-and-island-title">A garden and an island</h2>
         <div class="pair">
           <figure id="paradise-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
             <img loading="lazy" decoding="async" src="assets/images/paradise.jpg"
               alt="Pairs of figures embrace among fruit trees, flowers, animals, and angels.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
             <figcaption>Paradise · Giovanni di Paolo, Siena, 1445</figcaption>
             <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
               <p>One thing that caught my attention in this painting is how the people are reaching out to each other among the flowers. This small painting was originally part of a Sienese altarpiece. Instead of only showing paradise as a beautiful environment, it also gives us an idea of how important the relationships between people might be in someone's imagination of a perfect world.</p>
 
             </div>
           </figure>
           <figure id="utopia-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
             <img loading="lazy" decoding="async" src="assets/images/utopia-map.jpg"
               alt="A woodcut island with settlements and ships, surrounded by water.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
             <figcaption>The island of Utopia · Louvain, 1516</figcaption>
             <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
               <p>In this map of Thomas More's Utopia, what we can see is the overall arrangement of the island and some of its settlements. The map appeared alongside an invented alphabet in the first edition of Utopia. Although we can see how the island is organized from above, how much can we actually understand about the everyday life of someone living in one of these settlements?</p>
 
             </div>
@@ -263,39 +246,36 @@
         </div>
         <div data-crop="paradise-art" data-x="48" data-y="52" data-label="Inspect an embrace"></div>
         <div data-crop="utopia-art" data-x="48" data-y="44" data-label="Inspect the island’s settlements"></div>
-        <!-- OPTIONAL DETAIL: This comparison reuses two figure ids in order. To add another,
-         copy the div, change the ids to the two figures you want, and keep their order.
-         Remove this div to remove this comparison. The original works remain in the tour. -->
+
         <div data-compare="peach-art utopia-art" data-label="Compare the village and the island"></div>
         <p class="question">If you were looking for what makes people happy in these two places, what would you pay attention to in each image?</p>
       </section>
-      <!-- GALLERY END: A garden and an island -->
+
     </div>
     <details class="extended" id="extended"><summary>Explore more historical visions of paradise</summary>
-      <!-- GALLERY START: Before writing
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
+
       <section class="gallery" id="before-writing" data-stop="Sulawesi cave art" data-era="≥51,200 years ago"
         aria-labelledby="before-writing-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
         <p class="place">Sulawesi, Indonesia · At least 51,200 years ago</p>
         <h2 id="before-writing-title">Before writing</h2>
         <figure id="cave-art">
-          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
           <img loading="lazy" decoding="async" src="assets/images/sulawesi-panel.jpg"
             alt="In a color-enhanced photograph, red pigment on a limestone surface forms a pig and smaller human-like figures.">
-          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
           <figcaption>Leang Karampuang · South Sulawesi · Color-enhanced research photograph</figcaption>
           <div class="work-note">
-            <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
             <p>If we look carefully at the red pigment in this cave painting, we can identify the shape of a pig. By studying the mineral deposits that formed over the painting, researchers were able to estimate its minimum age. The tracing allows us to see more clearly which parts of the painting the researchers interpreted as figures.</p>
 
           </div>
         </figure>
-        <!-- OPTIONAL DETAIL: A second view follows the same area of the panel. -->
+
         <details class="tracing">
           <summary>Compare the research tracing</summary>
           <figure>
-            <!-- EDIT IMAGE: Keep the tracing and panel at the same scale. -->
+
             <img loading="lazy" src="assets/images/sulawesi-tracing.jpg"
               alt="Research drawing outlines the pig and smaller human-like figures visible on the panel.">
             <figcaption>Leang Karampuang · Research tracing by Oktaviana et al., 2024</figcaption>
@@ -303,60 +283,54 @@
         </details>
         <p class="question">Although these images have survived for such a long period of time, we don't actually know what the people who created them thought about a better world. I think this is also a reminder that an image doesn't necessarily give us enough information to understand the intentions of the person who created it.</p>
       </section>
-      <!-- GALLERY END: Before writing -->
 
-<!-- GALLERY START: When the wolf lets the lamb graze
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="dilmun" data-stop="Dilmun" data-era="1900–1600 BCE" aria-labelledby="dilmun-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
         <p class="place">Nippur, Mesopotamia · Tablet dated 1900–1600 BCE</p>
         <h2 id="dilmun-title">When the wolf lets the lamb graze</h2>
         <figure id="dilmun-art">
-          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
           <img loading="lazy" decoding="async" src="assets/images/dilmun.jpg?edition=archive-1"
             alt="Three joined clay fragments carry columns of closely spaced wedge-shaped writing.">
-          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
           <figcaption>Tablet of <cite>Enki and Ninhursanga</cite> · Nippur, 1900–1600 BCE · Photograph published in
             1915.</figcaption>
           <div class="work-note">
-            <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
             <p>What these marks on the clay preserve is a poem about Dilmun, a place where even a wolf would leave the lambs in peace. Similar to what we saw in the mongoose story, the behavior of an animal can tell us something important about the world being described. However, even in this peaceful place, fresh water is still needed for the land to produce grain. So although this place is imagined differently from the ordinary world, it still has certain conditions that need to be fulfilled.</p>
 
           </div>
         </figure>
       </section>
-      <!-- GALLERY END: When the wolf lets the lamb graze -->
 
-<!-- GALLERY START: The good life
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="the-good-life" data-stop="Egypt, Greece &amp; India"
         data-era="2nd–1st millennium BCE" aria-labelledby="the-good-life-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
         <p class="place">Egypt · Greece · India</p>
         <h2 id="the-good-life-title">The good life</h2>
         <p class="question">When you imagine yourself living in a perfect world, do you imagine that you would still have to work?</p>
         <div class="pair">
           <figure id="egypt-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
             <img loading="lazy" decoding="async" src="assets/images/egyptian-harvest.jpg"
               alt="Sennedjem and Iineferti sow, pull flax, and harvest grain in ordered bands of fields.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
             <figcaption>Fields of Iaru · Egypt, ca. 1300–1224 BCE · Facsimile, 1922</figcaption>
             <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
               <p>What we can see from this painting is Sennedjem and Iineferti together in a field where they are still involved in agricultural work. One thing I find interesting about this representation of the afterlife is that it doesn't necessarily imagine a perfect world as a place where people no longer have to work.</p>
 
             </div>
           </figure>
           <figure id="hesiod-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
             <img loading="lazy" decoding="async" src="assets/images/golden-age.jpg?edition=archive-1"
               alt="People recline beneath broad trees and gather fruit, animals rest nearby, and Saturn looks down from a cloud.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
             <figcaption>Abraham Bloemaert, <cite>The Golden Age</cite>, 1603 · A later artist imagines the ancient
               tradition.</figcaption>
             <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
               <p>In this illustration, we can see a child blowing bubbles while other people are gathering fruit nearby. Bloemaert created this artwork more than two thousand years after Hesiod described a generation that lived from the abundance of the earth. If we compare this image with the Egyptian representation of the afterlife, we can see that people's everyday activities are imagined quite differently. Which of these two ways of living is closer to your own imagination of a perfect world?</p>
 
             </div>
@@ -365,83 +339,77 @@
         <aside class="alcove">
           <h3>Beyond another lifetime</h3>
           <figure id="jain-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
             <img loading="lazy" decoding="async" src="assets/images/mahavira.jpg"
               alt="Mahavira sits above a pale crescent in a manuscript painting from Gujarat.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
             <figcaption>Mahavira as a liberated soul · Gujarat, 15th century</figcaption>
             <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
               <p>Unlike the previous two images where people are involved in different activities, this artwork mainly draws our attention to one figure sitting above a pale crescent. What I find interesting about this comparison is that a better existence doesn't always have to be represented through material abundance or activities shared with other people. What do you notice differently when there is only one main figure to look at?</p>
 
             </div>
           </figure>
         </aside>
       </section>
-      <!-- GALLERY END: The good life -->
 
-<!-- GALLERY START: A promise of paradise
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="a-promise" data-stop="Christian prints"
         aria-labelledby="a-promise-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
         <p class="place">Netherlandish and French engravings</p>
         <h2 id="a-promise-title">A promise of paradise</h2>
         <div class="pair">
           <figure id="luke-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
             <img loading="lazy" decoding="async" src="assets/images/luke-paradise.jpg?edition=archive-1"
               alt="In an architectural frame, Christ hangs between two thieves above a crowd of mourners and soldiers.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
             <figcaption>Philips Galle after Jan van der Straet, <cite>Christ on the Cross between Two Thieves</cite>,
               undated.</figcaption>
             <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
               <p>When I first looked at this engraving, the figure on the middle cross was what caught my attention. But there are also many other people within this image who are experiencing the same event from different positions. If you start by looking at the people gathered below instead of the central figure, whose experience would you be more interested in understanding?</p>
 
             </div>
           </figure>
           <figure id="city-art">
-            <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
             <img loading="lazy" decoding="async" src="assets/images/new-jerusalem.jpg?edition=archive-1"
               alt="A winged angel gestures beside John beneath a city dense with towers and arcades; boats line the water at the right.">
-            <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
             <figcaption>Jean Duvet, <cite>The Angel Shows Saint John the New Jerusalem</cite>.
             </figcaption>
             <div class="work-note">
-              <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
               <p>By following the direction of the angel's gesture, we can see the towers of the city and the boats along the water. From the position where John is standing, we are given an overall view of this city. Similar to the city images at the entrance, however, we are still looking at it from the outside. What would you want to know about this place if you were actually going to live inside it?</p>
 
             </div>
           </figure>
         </div>
       </section>
-      <!-- GALLERY END: A promise of paradise -->
 
-<!-- GALLERY START: A garden underfoot
-       Move this section and its closing comment together. Keep its id for bookmarks. -->
       <section class="gallery" id="garden-carpet" data-stop="Gardens of paradise" data-era="18th century"
         aria-labelledby="garden-carpet-title">
-        <!-- EDIT WORDING: Place, era, and title. Edit data-stop and data-era above for the short timeline label. -->
+
         <p class="place">Northwestern Iran or Kurdistan · Eighteenth-century textile</p>
         <h2 id="garden-carpet-title">A garden underfoot</h2>
         <figure id="carpet-art">
-          <!-- EDIT IMAGE: Replace src and describe the new image in alt. Check its credit below. -->
+
           <img loading="lazy" decoding="async" src="assets/images/garden-carpet.jpg"
             alt="Narrow waterways divide a planted garden seen from above, edged by trees and flowers.">
-          <!-- EDIT WORDING: Title, place, and dates appear beside the artwork. -->
+
           <figcaption>Fragment of a Garden Carpet · Northwestern Iran or Kurdistan, 18th century</figcaption>
           <div class="work-note">
-            <!-- EDIT WORDING: This note appears directly below the artwork. -->
+
             <p>What we can see from the design of this carpet is a canal running between different rows of trees. The arrangement allows us to look at the entire garden from above. But if you could actually enter this garden instead of just looking at its overall design, which part of it would you want to explore first?</p>
 
           </div>
         </figure>
         <div data-crop="carpet-art" data-x="50" data-y="50" data-label="Inspect the canals and planting"></div>
       </section>
-      <!-- GALLERY END: A garden underfoot -->
+
     </details>
-    <!-- GALLERY START: After Omelas -->
+
     <section class="gallery" id="panga" aria-labelledby="panga-title">
       <p class="place">After Omelas · Inside the Citadel</p>
       <h2 id="panga-title">A walk through the Presidium</h2>
@@ -452,9 +420,7 @@
       <p class="question">If you were one of the people who walked away from Omelas and eventually arrived at a place like this, what would make you decide to stay here?</p>
       <div class="work-note"><p>Imagine yourself sitting somewhere on this terrace and looking at the environment around you. This might be a very enjoyable place to spend your time, but most of the residents of the Citadel actually live in the Wards rather than the Presidium. So when we imagine ourselves enjoying this garden, are we imagining the everyday life of most people living in the Citadel, or only the experience of a particular group of people?</p></div>
     </section>
-    <!-- GALLERY END: After Omelas -->
 
-<!-- GALLERY START: Two stations -->
       <section class="gallery" id="ladyland" data-stop="Two space stations" data-era="2012–2014" aria-labelledby="ladyland-title">
         <p class="place">Mass Effect · Interstellar</p>
         <h2 id="ladyland-title">Two places to call home</h2>
@@ -482,7 +448,7 @@
         <div class="work-note"><p>But what if you don't get to decide which position you would have in that society? Would you still make the same choice? Before deciding to live in either of these places, what is one thing about the society that you would want to understand better?</p></div>
 
       </section>
-      <!-- GALLERY END: Two stations -->
+
     <section class="gallery" aria-labelledby="return-title"><h2 id="return-title">Back to your window</h2>
       <p>At the entrance of this museum, I chose the view from a window before really considering who would have the opportunity to live behind that window. I still think the city looks beautiful, and I don't think there is anything necessarily wrong with enjoying that view. But after going through these different stories, I also want to understand what the same city might look like from the perspective of someone living in the alley below it.</p>
       <p>The next time a city on your screen makes you think, “I want to live there,” whose life are you imagining?</p>
